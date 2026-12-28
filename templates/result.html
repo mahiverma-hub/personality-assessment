@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Your Personality Result</title>
+<style>
+body {
+    background: #f3eaff;
+    font-family: Arial;
+    text-align: center;
+    padding: 40px;
+}
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 650px;
+    margin: auto;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Your Personality Assessment Result</h1>
+<h2>Personality Scores</h2>
+{{ scores_table | safe }}
+<h2>ML Predicted Cluster: {{ cluster }}</h2>
+<p>These results are based on your questionnaire responses.</p>
+<a href="/">Back to Home</a>
+</div>
+</body>
+</html>
